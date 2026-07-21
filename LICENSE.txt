@@ -1,0 +1,31 @@
+MODIT EnglishBoard - Software License Agreement
+Version 1.0.0 | © 2026 MODIT Technologies
+
+THIS SOFTWARE IS LICENSED FOR EDUCATIONAL USE IN SCHOOLS.
+
+1. GRANT OF LICENSE
+MODIT Technologies grants you a non-exclusive, non-transferable license to use
+MODIT EnglishBoard on Windows PCs within your institution for teaching English.
+
+2. OFFLINE USE
+The software works fully offline. No internet connection required.
+All data remains on your local machine in data/ folder.
+
+3. RESTRICTIONS
+You may not:
+- Reverse engineer or decompile
+- Distribute modified versions without permission
+- Use for commercial resale without license from MODIT
+
+4. SUPPORT
+Support: support@modit.ug | www.modit.ug
+Schools in Uganda receive priority support.
+
+5. DISCLAIMER
+Software provided "as is" for educational improvement.
+No warranty of merchantability.
+
+© 2026 MODIT Technologies, Kampala, Uganda
+All Rights Reserved.
+
+Tagline: The Digital English Classroom for High Schools

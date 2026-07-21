@@ -1,0 +1,76 @@
+===============================================
+MODIT EnglishBoard - WHERE IS THE .EXE FILE?
+===============================================
+MODIT Technologies - 2026
+Version 1.0.0
+
+SHORT ANSWER:
+-------------
+The .EXE file is NOT in this folder yet because it must be
+BUILT from source code using PyInstaller ON WINDOWS.
+
+This folder contains the COMPLETE SOURCE CODE of the professional
+offline application. That is normal for Python desktop apps.
+
+AFTER YOU BUILD ON WINDOWS, YOU WILL FIND:
+
+If you built with --onedir (default, recommended):
+  dist\MODIT EnglishBoard\MODIT EnglishBoard.exe   <- YOUR EXE HERE
+  dist\MODIT EnglishBoard\_internal\...          (dependencies)
+
+If you built with --onefile:
+  dist\MODIT EnglishBoard.exe   <- Single 200MB file
+
+HOW TO BUILD IN 1 MINUTE ON WINDOWS:
+------------------------------------
+1. On Windows PC, install Python 3.13 from python.org (check "Add to PATH")
+2. Copy this MODIT_EnglishBoard folder to Desktop
+3. Double-click: build_windows.bat
+4. Wait 3-5 minutes (first time downloads dependencies)
+5. Open: dist\MODIT EnglishBoard\MODIT EnglishBoard.exe
+   DONE!
+
+ALTERNATIVE:
+  Right-click -> Run as Administrator -> build_windows.bat
+
+TO RUN WITHOUT EXE (for testing):
+---------------------------------
+pip install -r requirements.txt
+python app.py
+
+WHY NO EXE HERE?
+----------------
+- This chat environment runs Linux, not Windows
+- PyInstaller on Linux creates Linux binaries, not Windows .exe
+- Windows .exe can ONLY be created on Windows (by design)
+- This is standard for all Python/Qt apps
+
+FILES INCLUDED FOR BUILDING:
+----------------------------
+- build_exe.py              -> Main build script (cross-platform)
+- MODIT_EnglishBoard.spec   -> PyInstaller configuration
+- build_windows.bat         -> Double-click builder for Windows CMD
+- build_windows.ps1         -> Builder for Windows PowerShell
+- assets/icons/app.ico      -> Application icon for EXE
+- requirements.txt          -> Python dependencies
+
+WHAT YOU HAVE NOW IS COMPLETE:
+------------------------------
+✓ 15+ Python modules (production code)
+✓ Interactive whiteboard engine (QGraphicsScene/View)
+✓ 11 teaching modules fully implemented
+✓ Offline SQLite database with seeded data
+✓ PDF/DOCX/PNG/MEB export
+✓ Light/Dark themes, touch support
+✓ Classroom tools
+✓ Splash screen + branding
+
+All you need is to run build_windows.bat on any Windows PC.
+
+NEED HELP?
+----------
+Email: support@modit.ug
+Website: www.modit.ug
+
+© 2026 MODIT Technologies - All Rights Reserved
+Offline-First Educational Technology for Africa
